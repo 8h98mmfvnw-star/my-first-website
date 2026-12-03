@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Мой первый сайт</h1>
+    <p>Я учусь программировать!</p>
+
+    <h2>Мой счётчик</h2>
+
+    <p>Количество нажатий: <span id="count">0</span></p>
+
+    <button onclick="increaseCount()">Нажми меня</button>
+
+    <script src="script.js"></script>
+
+</body>
+<header>
+    <div class="logo">MyPortfolio</div>
+
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <button onclick="changeTheme()">Сменить тему</button>
+        <button onclick="myMessage()">Приветствие</button>
+        <input type="text" id="userName" placeholder="Введи своё имя">
+
+<button onclick="greetUser()">Поздороваться</button>
+    </nav>
+</header>
+<section id="home">
+    <h1>Привет! Я начинающий разработчик</h1>
+    <p>Изучаю веб-разработку и создаю свои первые проекты.</p>
+</section>
+
+<section id="about">
+    <h2>Обо мне</h2>
+    <p>Я изучаю HTML, CSS и JavaScript.</p>
+    <p>Моя цель — стать профессиональным разработчиком.</p>
+</section>
+
+<section id="projects">
+    <h2>Мои проекты</h2>
+    <p>Здесь представлены мои первые работы.</p>
+
+    <div class="projects-container">
+
+        <div class="project-card">
+            <h3>My First Website</h3>
+            <p>Мой первый сайт на HTML и CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>JavaScript Counter</h3>
+            <p>Интерактивный счётчик на JavaScript.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Future Project</h3>
+            <p>Мой следующий большой проект.</p>
+        </div>
+
+    </div>
+</section>
+</section>
+</html>
